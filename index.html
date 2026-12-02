@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Từ Vựng Tiếng Anh Lớp 8</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== STICKY TOP APP BAR ===== -->
+  <header class="app-header">
+    <div class="header-top">
+      <div class="app-brand">
+        <div class="brand-icon">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <div class="brand-title">
+          <h1>Tiếng Anh Lớp 8</h1>
+          <span class="sub">74 Từ vựng · 5 buổi + Review</span>
+        </div>
+      </div>
+      <div class="voice-badge">
+        <i class="fa-brands fa-google"></i>
+        <span>GG Dịch</span>
+      </div>
+    </div>
+
+    <!-- Search -->
+    <div class="search-wrapper">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <input type="text" id="searchInput" placeholder="Tìm từ tiếng Anh hoặc tiếng Việt..." autocomplete="off">
+      <button class="clear-search" id="clearSearchBtn" aria-label="Xóa tìm kiếm">
+        <i class="fa-solid fa-circle-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Day Filter Pills -->
+    <div class="day-pills">
+      <button class="pill" data-day="5">📅 Day 5 </button>
+      <button class="pill" data-day="4">📅 Day 4 </button>
+      <button class="pill" data-day="1">📅 Day 1 </button>
+      <button class="pill" data-day="2">📅 Day 2 </button>
+      <button class="pill" data-day="3">📅 Day 3 </button>
+      <button class="pill" data-day="review">🃏 Review (1,2,3)</button>
+
+
+
+    </div>
+  </header>
+
+  <!-- ===== MAIN LIST ===== -->
+  <main class="main-content">
+    <div class="stats-hint">
+      <span>Chạm vào thẻ để nghe phát âm</span>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <span id="countBadge" class="count-badge">36 từ</span>
+        <span id="speedBadge">
+          <i class="fa-solid fa-gauge-high"></i> <strong>1.0x</strong>
+        </span>
+      </div>
+    </div>
+
+    <div class="vocab-list" id="cardContainer">
+      <!-- Injected by app.js -->
+    </div>
+  </main>
+
+
+  <!-- ===== BOTTOM CONTROL BAR ===== -->
+  <nav class="mobile-bottom-bar">
+    <div class="bar-content">
+      <button class="bottom-btn" id="speedToggleBtn">
+        <i class="fa-solid fa-bolt"></i>
+        <span id="speedText">1.0x</span>
+      </button>
+      <button class="bottom-btn primary" id="playAllBtn">
+        <i class="fa-solid fa-play"></i>
+        <span>Nghe tất cả</span>
+      </button>
+      <button class="bottom-btn" id="shuffleBtn">
+        <i class="fa-solid fa-shuffle"></i>
+        <span>Đảo từ</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast-pill" id="toast">
+    <i class="fa-solid fa-volume-high"></i>
+    <span id="toastMsg">Đang phát âm...</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
