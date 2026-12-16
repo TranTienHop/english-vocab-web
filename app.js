@@ -101,17 +101,137 @@ const rawVocabData = [
   { id: 72, en: "river",            ipa: "/ˈrɪv.ər/",               vi: "dòng sông",                       day: 5, category: "vocab", catName: "Từ vựng" },
   { id: 73, en: "jump",             ipa: "/dʒʌmp/",                 vi: "nhảy",                            day: 5, category: "vocab", catName: "Từ vựng" },
   { id: 74, en: "catch",            ipa: "/kætʃ/",                  vi: "bắt lấy, chộp lấy",               day: 5, category: "vocab", catName: "Từ vựng" },
+
+  // ── DAY 7 ── Ngữ pháp: V-ing / to V · So sánh bất quy tắc · Dấu hiệu Future
+  { id: 75, en: "Like",  vi: "Thích",      day: 7, layout: "branch2", speechText: "Like",  category: "verb-both", catName: "V-ing / to V" },
+  { id: 76, en: "Love",  vi: "Yêu thích",  day: 7, layout: "branch2", speechText: "Love",  category: "verb-both", catName: "V-ing / to V" },
+  { id: 77, en: "Hate",  vi: "Ghét",       day: 7, layout: "branch2", speechText: "Hate",  category: "verb-both", catName: "V-ing / to V" },
+
+  { id: 78, en: "enjoy",  vi: "Thích thú, tận hưởng", day: 7, layout: "branch1", form: "V-ing", speechText: "enjoy",  category: "verb-ing", catName: "Chỉ + V-ing" },
+  { id: 79, en: "fancy",  vi: "Thích, muốn",          day: 7, layout: "branch1", form: "V-ing", speechText: "fancy",  category: "verb-ing", catName: "Chỉ + V-ing" },
+  { id: 80, en: "dislike", vi: "Không thích",         day: 7, layout: "branch1", form: "V-ing", speechText: "dislike", category: "verb-ing", catName: "Chỉ + V-ing" },
+  { id: 81, en: "detest",  vi: "Ghét cay ghét đắng",  day: 7, layout: "branch1", form: "V-ing", speechText: "detest",  category: "verb-ing", catName: "Chỉ + V-ing" },
+
+  { id: 82, en: "Good",        comparative: "Better",              superlative: "The best",                         vi: "Tốt / Giỏi", day: 7, layout: "chain", speechText: "Good Better The best",   category: "irregular", catName: "So sánh bất quy tắc" },
+  { id: 83, en: "Bad",         comparative: "Worse",               superlative: "The worst",                        vi: "Tệ / Xấu",  day: 7, layout: "chain", speechText: "Bad Worse The worst",    category: "irregular", catName: "So sánh bất quy tắc" },
+  { id: 84, en: "Much / Many", comparative: "More",                superlative: "The most",                         vi: "Nhiều",     day: 7, layout: "chain", speechText: "Much Many More The most", category: "irregular", catName: "So sánh bất quy tắc" },
+  { id: 85, en: "Little",      comparative: "Less",                superlative: "The least",                        vi: "Ít",        day: 7, layout: "chain", speechText: "Little Less The least",  category: "irregular", catName: "So sánh bất quy tắc" },
+  { id: 86, en: "Far",         comparative: "Farther / Further",   superlative: "The farthest / The furthest",      vi: "Xa",        day: 7, layout: "chain", speechText: "Far Farther Further",     category: "irregular", catName: "So sánh bất quy tắc" },
+
+  { id: 87, en: "Tomorrow",     vi: "Ngày mai.",         day: 7, layout: "signal", speechText: "Tomorrow",     category: "future-signal", catName: "Tương lai đơn" },
+  { id: 88, en: "Next week",    vi: "Tuần tới.",         day: 7, layout: "signal", speechText: "Next week",    category: "future-signal", catName: "Tương lai đơn" },
+  { id: 89, en: "Next month",   vi: "Tháng tới.",        day: 7, layout: "signal", speechText: "Next month",   category: "future-signal", catName: "Tương lai đơn" },
+  { id: 90, en: "In the future", vi: "Trong tương lai.", day: 7, layout: "signal", speechText: "In the future", category: "future-signal", catName: "Tương lai đơn" },
+  { id: 91, en: "Soon",         vi: "Sớm.",              day: 7, layout: "signal", speechText: "Soon",         category: "future-signal", catName: "Tương lai đơn" },
+
+  // ── DAY 8 ── Liên từ FANBOYS
+  { id: 92, en: "For", ipa: "/fɔːr/", vi: "Vì, bởi vì", day: 8, category: "conj", catName: "Liên từ FANBOYS" },
+  { id: 93, en: "And", ipa: "/ænd/", vi: "Và", day: 8, category: "conj", catName: "Liên từ FANBOYS" },
+  { id: 94, en: "Nor", ipa: "/nɔːr/", vi: "Cũng không", day: 8, category: "conj", catName: "Liên từ FANBOYS" },
+  { id: 95, en: "But", ipa: "/bʌt/", vi: "Nhưng", day: 8, category: "conj", catName: "Liên từ FANBOYS" },
+  { id: 96, en: "Or", ipa: "/ɔːr/", vi: "Hoặc", day: 8, category: "conj", catName: "Liên từ FANBOYS" },
+  { id: 97, en: "So", ipa: "/səʊ/", vi: "Vì thế", day: 8, category: "conj", catName: "Liên từ FANBOYS" },
+
+  // ── DAY 9 ── Dấu hiệu nhận biết thì
+  { id: 98,  en: "everyday",      ipa: "/ˌev.riˈdeɪ/",          vi: "Hàng ngày",        day: 9, category: "signal", catName: "Hiện tại đơn" },
+  { id: 99,  en: "always",        ipa: "/ˈɔːl.weɪz/",           vi: "Luôn luôn",        day: 9, category: "signal", catName: "Hiện tại đơn" },
+  { id: 100, en: "often",         ipa: "/ˈɒf.ən/",              vi: "Thường xuyên",     day: 9, category: "signal", catName: "Hiện tại đơn" },
+  { id: 101, en: "usually",       ipa: "/ˈjuː.ʒu.ə.li/",        vi: "Thường",           day: 9, category: "signal", catName: "Hiện tại đơn" },
+  { id: 102, en: "sometimes",     ipa: "/ˈsʌm.taɪmz/",          vi: "Thỉnh thoảng",     day: 9, category: "signal", catName: "Hiện tại đơn" },
+  { id: 103, en: "never",         ipa: "/ˈnev.ər/",             vi: "Không bao giờ",    day: 9, category: "signal", catName: "Hiện tại đơn" },
+  { id: 104, en: "rarely",        ipa: "/ˈreə.li/",             vi: "Hiếm khi",         day: 9, category: "signal", catName: "Hiện tại đơn" },
+  { id: 105, en: "frequently",    ipa: "/ˈfriː.kwənt.li/",      vi: "Thường xuyên",     day: 9, category: "signal", catName: "Hiện tại đơn" },
+
+  { id: 106, en: "now",           ipa: "/naʊ/",                 vi: "Bây giờ",          day: 9, category: "signal", catName: "Hiện tại tiếp diễn" },
+  { id: 107, en: "at the moment", ipa: "/æt ðə ˈməʊ.mənt/",     vi: "Ngay lúc này",     day: 9, category: "signal", catName: "Hiện tại tiếp diễn" },
+  { id: 108, en: "at present",    ipa: "/æt ˈprez.ənt/",        vi: "Hiện nay",         day: 9, category: "signal", catName: "Hiện tại tiếp diễn" },
+  { id: 109, en: "Look!",         ipa: "/lʊk/",                 vi: "Nhìn kìa!",        day: 9, category: "signal", catName: "Hiện tại tiếp diễn" },
+  { id: 110, en: "Be quiet!",     ipa: "/bi ˈkwaɪ.ət/",         vi: "Im lặng!",         day: 9, category: "signal", catName: "Hiện tại tiếp diễn" },
+  { id: 111, en: "Be careful!",   ipa: "/bi ˈkeə.fəl/",         vi: "Cẩn thận!",        day: 9, category: "signal", catName: "Hiện tại tiếp diễn" },
+
+  { id: 112, en: "yesterday",     ipa: "/ˈjest.ə.deɪ/",         vi: "Hôm qua",          day: 9, category: "signal", catName: "Quá khứ đơn" },
+  { id: 113, en: "last time",     ipa: "/lɑːst taɪm/",          vi: "Lần trước",        day: 9, category: "signal", catName: "Quá khứ đơn" },
+  { id: 114, en: "ago",           ipa: "/əˈɡəʊ/",               vi: "Cách đây",         day: 9, category: "signal", catName: "Quá khứ đơn" },
+  { id: 115, en: "in 1970",       ipa: "/ɪn ˌnaɪn.tiːn ˈsev.ən.ti/", vi: "Năm 1970",    day: 9, category: "signal", catName: "Quá khứ đơn" },
+  { id: 116, en: "in June",       ipa: "/ɪn dʒuːn/",            vi: "Tháng Sáu",        day: 9, category: "signal", catName: "Quá khứ đơn" },
+
+  // ── DAY 10 ── Tính từ
+  { id: 117, en: "beautiful",   ipa: "/ˈbjuː.tɪ.fəl/",   vi: "Xinh đẹp",     day: 10, category: "adj", catName: "Tính từ" },
+  { id: 118, en: "nice",        ipa: "/naɪs/",           vi: "Tốt, dễ chịu", day: 10, category: "adj", catName: "Tính từ" },
+  { id: 119, en: "quiet",       ipa: "/ˈkwaɪ.ət/",       vi: "Yên tĩnh",     day: 10, category: "adj", catName: "Tính từ" },
+  { id: 120, en: "noisy",       ipa: "/ˈnɔɪ.zi/",        vi: "Ồn ào",        day: 10, category: "adj", catName: "Tính từ" },
+  { id: 121, en: "friendly",    ipa: "/ˈfrend.li/",      vi: "Thân thiện",   day: 10, category: "adj", catName: "Tính từ" },
+  { id: 122, en: "happy",       ipa: "/ˈhæp.i/",         vi: "Vui vẻ",       day: 10, category: "adj", catName: "Tính từ" },
+  { id: 123, en: "sad",         ipa: "/sæd/",            vi: "Buồn",         day: 10, category: "adj", catName: "Tính từ" },
+  { id: 124, en: "lazy",        ipa: "/ˈleɪ.zi/",        vi: "Lười biếng",   day: 10, category: "adj", catName: "Tính từ" },
+  { id: 125, en: "bad",         ipa: "/bæd/",            vi: "Xấu, tệ",      day: 10, category: "adj", catName: "Tính từ" },
+  { id: 126, en: "big",         ipa: "/bɪɡ/",            vi: "To, lớn",      day: 10, category: "adj", catName: "Tính từ" },
+  { id: 127, en: "small",       ipa: "/smɔːl/",          vi: "Nhỏ",          day: 10, category: "adj", catName: "Tính từ" },
+  { id: 128, en: "clean",       ipa: "/kliːn/",          vi: "Sạch sẽ",      day: 10, category: "adj", catName: "Tính từ" },
+  { id: 129, en: "dirty",       ipa: "/ˈdɜː.ti/",        vi: "Bẩn",          day: 10, category: "adj", catName: "Tính từ" },
+  { id: 130, en: "busy",        ipa: "/ˈbɪz.i/",         vi: "Bận rộn",      day: 10, category: "adj", catName: "Tính từ" },
+  { id: 131, en: "interesting", ipa: "/ˈɪn.trə.stɪŋ/",   vi: "Thú vị",       day: 10, category: "adj", catName: "Tính từ" },
 ];
+
+// Review sets (UI Day 6 = data day 7)
+const REVIEW_SETS = {
+  review:  { days: [1, 2, 3],       label: "Review (1,2,3)" },
+  review2: { days: [8, 7, 5, 4],    label: "Review (8,6,5,4)" },
+  review3: { days: [9, 10],         label: "Review (9,10)" },
+};
+
+function isReviewMode(day = currentDay) {
+  return Object.prototype.hasOwnProperty.call(REVIEW_SETS, day);
+}
+
+function getReviewDays(day = currentDay) {
+  return REVIEW_SETS[day]?.days || [];
+}
+
+function shuffleArray(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function buildReviewDeck(dayKey, keyword = "") {
+  const days = getReviewDays(dayKey);
+  const q = keyword.toLowerCase().trim();
+  const filtered = rawVocabData.filter(item => {
+    if (!days.includes(item.day)) return false;
+    if (!q) return true;
+    return item.en.toLowerCase().includes(q) ||
+      item.vi.toLowerCase().includes(q) ||
+      (item.title && item.title.toLowerCase().includes(q)) ||
+      (item.details && item.details.some(d => d.toLowerCase().includes(q)));
+  });
+  // Mặc định xáo trộn lộn xộn; khi đang tìm kiếm thì giữ thứ tự day
+  if (!q) return shuffleArray(filtered);
+  return filtered.sort((a, b) => days.indexOf(a.day) - days.indexOf(b.day) || a.id - b.id);
+}
+
+/** Hiển thị số ngày đúng với pill (data day 7 = Day 6 trên UI) */
+function displayDayNum(dayNum) {
+  return dayNum === 7 ? 6 : dayNum;
+}
 
 // Day config
 const DAY_CONFIG = {
-  all:    { label: "Tất cả",  count: rawVocabData.length },
-  1:      { label: "📅 Day 1", count: rawVocabData.filter(w => w.day === 1).length },
-  2:      { label: "📅 Day 2", count: rawVocabData.filter(w => w.day === 2).length },
-  3:      { label: "📅 Day 3", count: rawVocabData.filter(w => w.day === 3).length },
-  4:      { label: "📅 Day 4", count: rawVocabData.filter(w => w.day === 4).length },
-  5:      { label: "📅 Day 5", count: rawVocabData.filter(w => w.day === 5).length },
-  review: { label: "🃏 Day Review", count: rawVocabData.filter(w => w.day <= 3).length },
+  all:     { label: "Tất cả",  count: rawVocabData.length },
+  1:       { label: "📅 Day 1", count: rawVocabData.filter(w => w.day === 1).length },
+  2:       { label: "📅 Day 2", count: rawVocabData.filter(w => w.day === 2).length },
+  3:       { label: "📅 Day 3", count: rawVocabData.filter(w => w.day === 3).length },
+  4:       { label: "📅 Day 4", count: rawVocabData.filter(w => w.day === 4).length },
+  5:       { label: "📅 Day 5", count: rawVocabData.filter(w => w.day === 5).length },
+  7:       { label: "📅 Day 6", count: rawVocabData.filter(w => w.day === 7).length },
+  8:       { label: "📅 Day 8", count: rawVocabData.filter(w => w.day === 8).length },
+  9:       { label: "📅 Day 9", count: rawVocabData.filter(w => w.day === 9).length },
+  10:      { label: "📅 Day 10", count: rawVocabData.filter(w => w.day === 10).length },
+  review:  { label: "🃏 Review (1,2,3)",   count: rawVocabData.filter(w => [1, 2, 3].includes(w.day)).length },
+  review2: { label: "🃏 Review (8,6,5,4)", count: rawVocabData.filter(w => [4, 5, 7, 8].includes(w.day)).length },
+  review3: { label: "🃏 Review (9,10)",    count: rawVocabData.filter(w => [9, 10].includes(w.day)).length },
 };
 
 // ===== STATE =====
@@ -125,7 +245,7 @@ let speakSessionId = 0;
 let pinnedVoice   = null;
 
 // Flashcard Review State
-let flashcardDeck = rawVocabData.filter(w => w.day <= 3);
+let flashcardDeck = buildReviewDeck("review");
 let flashcardIndex = 0;
 let isCardFlipped = false;
 
@@ -134,6 +254,10 @@ const container      = document.getElementById("cardContainer");
 const searchInput    = document.getElementById("searchInput");
 const clearSearchBtn = document.getElementById("clearSearchBtn");
 const dayPills       = document.querySelectorAll(".day-pills .pill");
+const homeBtn        = document.getElementById("homeBtn");
+const btnLearn       = document.getElementById("btnLearn");
+const btnReview      = document.getElementById("btnReview");
+let appMode          = "home";
 const speedToggleBtn = document.getElementById("speedToggleBtn");
 const speedText      = document.getElementById("speedText");
 const speedBadge     = document.getElementById("speedBadge");
@@ -145,11 +269,15 @@ const toastMsg       = document.getElementById("toastMsg");
 
 // ===== DAY COLOR MAP =====
 const DAY_COLORS = {
-  1: { bg: "#eff6ff", border: "#93c5fd", text: "#1d4ed8", dot: "#3b82f6" },
-  2: { bg: "#f0fdf4", border: "#86efac", text: "#15803d", dot: "#22c55e" },
-  3: { bg: "#fdf4ff", border: "#e879f9", text: "#7e22ce", dot: "#a855f7" },
-  4: { bg: "#fff7ed", border: "#fdba74", text: "#c2410c", dot: "#f97316" },
-  5: { bg: "#f0fdfa", border: "#5eead4", text: "#0f766e", dot: "#14b8a6" },
+  1: { bg: "#fdf2f8", border: "#f9a8d4", text: "#be185d", dot: "#f472b6" },
+  2: { bg: "#fce7f3", border: "#f472b6", text: "#9d174d", dot: "#ec4899" },
+  3: { bg: "#fbcfe8", border: "#ec4899", text: "#831843", dot: "#db2777" },
+  4: { bg: "#fff1f2", border: "#fda4af", text: "#be123c", dot: "#f43f5e" },
+  5: { bg: "#fdf2f8", border: "#f9a8d4", text: "#9d174d", dot: "#be185d" },
+  7: { bg: "#fdf2f8", border: "#f9a8d4", text: "#be185d", dot: "#ec4899" },
+  8: { bg: "#fef2f2", border: "#fca5a5", text: "#b91c1c", dot: "#ef4444" },
+  9: { bg: "#fdf2f8", border: "#f9a8d4", text: "#9d174d", dot: "#db2777" },
+  10: { bg: "#fff1f2", border: "#fda4af", text: "#be123c", dot: "#f43f5e" },
 };
 
 // ===== RENDER CARDS =====
@@ -183,7 +311,7 @@ function renderList(list) {
     header.style.cssText = `background:${col.bg}; border-color:${col.border}; color:${col.text};`;
     header.innerHTML = `
       <span class="day-dot" style="background:${col.dot}"></span>
-      <span>Day ${dayNum}</span>
+      <span>Day ${displayDayNum(dayNum)}</span>
       <span class="day-word-count">${groups[day].length} từ</span>
     `;
     container.appendChild(header);
@@ -191,39 +319,107 @@ function renderList(list) {
     // Cards for this day
     groups[day].forEach(item => {
       const card = document.createElement("div");
-      card.className = `vocab-card ${item.isGrammar ? "grammar-card" : ""}`;
+      const layoutClass = item.layout ? `layout-${item.layout}` : "";
+      card.className = `vocab-card ${item.isGrammar ? "grammar-card" : ""} ${layoutClass}`.trim();
       card.id = `card-${item.id}`;
       card.setAttribute("data-word", item.en);
       card.style.setProperty("--day-dot", col.dot);
-
-      card.innerHTML = `
-        <div class="card-left">
-          ${item.title ? `<div class="grammar-title">${item.title}</div>` : ""}
-          <div class="word-row">
-            <span class="word-en ${item.isGrammar ? "grammar-en" : ""}">${item.en}</span>
-          </div>
-          ${item.details ? `
-            <ul class="grammar-details">
-              ${item.details.map(d => `<li>${d}</li>`).join("")}
-            </ul>
-          ` : ""}
-          <div class="word-vi">${item.vi}</div>
-        </div>
-        <div class="card-action">
-          <button class="btn-speaker" aria-label="Phát âm ${item.en}">
-            <i class="fa-solid fa-volume-high"></i>
-          </button>
-        </div>
-      `;
-
-      card.addEventListener("click", (e) => {
+      card.innerHTML = buildCardHTML(item);
+      card.addEventListener("click", () => {
         triggerHaptic();
         speakWord(item.speechText || item.en, item.id);
       });
-
       container.appendChild(card);
     });
   });
+}
+
+function buildCardHTML(item) {
+  if (item.layout === "branch2") {
+    return `
+      <div class="teal-body">
+        <div class="teal-verb">${item.en}</div>
+        <div class="branch-fork" aria-hidden="true">
+          <div class="branch-line up"><span class="branch-arrow">↗</span><span class="branch-label">V-ing</span></div>
+          <div class="branch-line down"><span class="branch-arrow">↘</span><span class="branch-label">to V</span></div>
+        </div>
+        <div class="teal-vi">${item.vi}</div>
+      </div>
+      <div class="card-action">
+        <button class="btn-speaker teal-speaker" aria-label="Phát âm ${item.en}">
+          <i class="fa-solid fa-volume-high"></i>
+        </button>
+      </div>`;
+  }
+
+  if (item.layout === "branch1") {
+    return `
+      <div class="teal-body">
+        <div class="teal-verb">${item.en}</div>
+        <div class="branch-single" aria-hidden="true">
+          <span class="branch-arrow">→</span>
+          <span class="branch-label">${item.form || "V-ing"}</span>
+        </div>
+        <div class="teal-vi">${item.vi}</div>
+      </div>
+      <div class="card-action">
+        <button class="btn-speaker teal-speaker" aria-label="Phát âm ${item.en}">
+          <i class="fa-solid fa-volume-high"></i>
+        </button>
+      </div>`;
+  }
+
+  if (item.layout === "chain") {
+    return `
+      <div class="teal-body chain-body">
+        <div class="chain-flow">
+          <span class="chain-word root">${item.en}</span>
+          <span class="chain-arrow">→</span>
+          <span class="chain-word">${item.comparative}</span>
+          <span class="chain-arrow">→</span>
+          <span class="chain-word">${item.superlative}</span>
+        </div>
+        <div class="teal-vi chain-vi">${item.vi}</div>
+      </div>
+      <div class="card-action">
+        <button class="btn-speaker teal-speaker" aria-label="Phát âm ${item.en}">
+          <i class="fa-solid fa-volume-high"></i>
+        </button>
+      </div>`;
+  }
+
+  if (item.layout === "signal") {
+    return `
+      <div class="signal-row">
+        <span class="signal-en">${item.en}</span>
+        <span class="signal-sep">:</span>
+        <span class="signal-vi">${item.vi}</span>
+      </div>
+      <div class="card-action">
+        <button class="btn-speaker signal-speaker" aria-label="Phát âm ${item.en}">
+          <i class="fa-solid fa-volume-high"></i>
+        </button>
+      </div>`;
+  }
+
+  return `
+    <div class="card-left">
+      ${item.title ? `<div class="grammar-title">${item.title}</div>` : ""}
+      <div class="word-row">
+        <span class="word-en ${item.isGrammar ? "grammar-en" : ""}">${item.en}</span>
+      </div>
+      ${item.details ? `
+        <ul class="grammar-details">
+          ${item.details.map(d => `<li>${d}</li>`).join("")}
+        </ul>
+      ` : ""}
+      ${!item.isGrammar ? `<div class="word-vi">${item.vi}</div>` : ""}
+    </div>
+    <div class="card-action">
+      <button class="btn-speaker" aria-label="Phát âm ${item.en}">
+        <i class="fa-solid fa-volume-high"></i>
+      </button>
+    </div>`;
 }
 
 // ===== HAPTIC =====
@@ -260,28 +456,41 @@ function speakWord(text, cardId, onEndedCallback) {
 
   showToast(`Đang đọc: "${text}"`);
 
-  const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&tl=en-US&client=tw-ob&q=${encodeURIComponent(text)}`;
-  currentAudio = new Audio(ttsUrl);
-  currentAudio.playbackRate = playbackSpeed;
-
   const onFinish = () => {
     if (mySessionId !== speakSessionId) return;
     if (activeCard) activeCard.classList.remove("playing");
     if (onEndedCallback) onEndedCallback();
   };
 
-  currentAudio.onended = onFinish;
-  currentAudio.onerror = () => {
-    if (mySessionId !== speakSessionId) return;
-    fallbackWebSpeech(text, onFinish, mySessionId);
+  // Mobile browsers only allow speech inside the tap handler, so it must run synchronously here.
+  if (IS_MOBILE && "speechSynthesis" in window) {
+    speakWithWebSpeech(text, onFinish, mySessionId, () => playGoogleTts(text, onFinish, mySessionId, null));
+    return;
+  }
+
+  playGoogleTts(text, onFinish, mySessionId, () => speakWithWebSpeech(text, onFinish, mySessionId, onFinish));
+}
+
+function playGoogleTts(text, onFinish, sessionId, onFail) {
+  const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&tl=en-US&client=tw-ob&q=${encodeURIComponent(text)}`;
+  currentAudio = new Audio();
+  currentAudio.referrerPolicy = "no-referrer";
+  currentAudio.src = ttsUrl;
+  currentAudio.playbackRate = playbackSpeed;
+
+  const fail = () => {
+    if (sessionId !== speakSessionId) return;
+    if (onFail) onFail(); else onFinish();
   };
+
+  currentAudio.onended = onFinish;
+  currentAudio.onerror = fail;
 
   const p = currentAudio.play();
   if (p !== undefined) {
     p.catch((err) => {
-      if (mySessionId !== speakSessionId) return;
       if (err && err.name === "AbortError") return;
-      fallbackWebSpeech(text, onFinish, mySessionId);
+      fail();
     });
   }
 }
@@ -300,17 +509,42 @@ function getPinnedVoice() {
   return pinnedVoice;
 }
 
-function fallbackWebSpeech(text, onEnd, sessionId) {
+let activeUtterance = null;
+
+function speakWithWebSpeech(text, onEnd, sessionId, onFail) {
   if (sessionId !== speakSessionId) return;
-  if (!("speechSynthesis" in window)) { if (onEnd) onEnd(); return; }
+  if (!("speechSynthesis" in window)) { (onFail || onEnd)(); return; }
+  const synth = window.speechSynthesis;
   const utt = new SpeechSynthesisUtterance(text);
   utt.lang = "en-US";
   utt.rate = playbackSpeed;
   const v = getPinnedVoice();
   if (v) utt.voice = v;
   utt.onend = () => { if (sessionId === speakSessionId && onEnd) onEnd(); };
-  utt.onerror = () => { if (sessionId === speakSessionId && onEnd) onEnd(); };
-  window.speechSynthesis.speak(utt);
+  utt.onerror = (e) => {
+    if (sessionId !== speakSessionId) return;
+    if (e && (e.error === "interrupted" || e.error === "canceled")) return;
+    (onFail || onEnd)();
+  };
+  // Chrome can garbage-collect an unreferenced utterance before onend fires.
+  activeUtterance = utt;
+  if (synth.paused) synth.resume();
+  synth.speak(utt);
+}
+
+const IS_MOBILE =
+  /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) ||
+  (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+// iOS keeps speech locked until the first utterance is spoken from a user gesture.
+function unlockSpeech() {
+  if (!("speechSynthesis" in window)) return;
+  const u = new SpeechSynthesisUtterance(" ");
+  u.volume = 0;
+  window.speechSynthesis.speak(u);
+}
+if (IS_MOBILE) {
+  document.addEventListener("touchend", unlockSpeech, { once: true, passive: true });
 }
 
 // ===== FLASHCARD REVIEW =====
@@ -332,28 +566,11 @@ function renderFlashcardView() {
   if (flashcardIndex < 0) flashcardIndex = 0;
 
   const item = flashcardDeck[flashcardIndex];
-  const col = DAY_COLORS[item.day] || DAY_COLORS[1];
-  const progressPercent = Math.round(((flashcardIndex + 1) / flashcardDeck.length) * 100);
 
   const wrapper = document.createElement("div");
   wrapper.className = "flashcard-wrapper";
 
   wrapper.innerHTML = `
-    <div class="fc-header">
-      <div class="fc-header-top">
-        <div class="fc-counter">
-          <i class="fa-solid fa-layer-group" style="color: #f59e0b;"></i>
-          <span>Thẻ ${flashcardIndex + 1} / ${flashcardDeck.length}</span>
-        </div>
-        <span class="fc-day-tag" style="background:${col.bg}; color:${col.text}; border: 1px solid ${col.border};">
-          Day ${item.day} · ${item.catName || "Từ vựng"}
-        </span>
-      </div>
-      <div class="fc-progress-track">
-        <div class="fc-progress-fill" style="width: ${progressPercent}%;"></div>
-      </div>
-    </div>
-
     <div class="flashcard-scene" id="fcScene" title="Chạm để lật xem nghĩa">
       <div class="flashcard-card ${isCardFlipped ? "is-flipped" : ""}" id="flashcardCard">
         <!-- Mặt trước (Tiếng Anh) -->
@@ -414,7 +631,7 @@ function renderFlashcardView() {
     </div>
 
     <div class="fc-tools-row">
-      <button class="fc-tool-pill" id="fcShuffleBtn" title="Đảo ngẫu nhiên tất cả thẻ trong Day Review">
+      <button class="fc-tool-pill" id="fcShuffleBtn" title="Đảo ngẫu nhiên tất cả thẻ trong Review">
         <i class="fa-solid fa-shuffle"></i> Xáo trộn thẻ
       </button>
       <button class="fc-tool-pill" id="fcRestartBtn" title="Quay lại thẻ đầu tiên">
@@ -540,10 +757,7 @@ function renderFlashcardView() {
 }
 
 function shuffleFlashcards() {
-  for (let i = flashcardDeck.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [flashcardDeck[i], flashcardDeck[j]] = [flashcardDeck[j], flashcardDeck[i]];
-  }
+  shuffleArray(flashcardDeck);
   flashcardIndex = 0;
   isCardFlipped = false;
   renderFlashcardView();
@@ -555,15 +769,8 @@ function applyFilter() {
   const keyword = searchInput.value.toLowerCase().trim();
   clearSearchBtn.style.display = keyword ? "block" : "none";
 
-  if (currentDay === "review") {
-    flashcardDeck = rawVocabData.filter(item => {
-      const inFirstThreeDays = item.day <= 3;
-      const matchSearch = item.en.toLowerCase().includes(keyword) || 
-                          item.vi.toLowerCase().includes(keyword) ||
-                          (item.title && item.title.toLowerCase().includes(keyword)) ||
-                          (item.details && item.details.some(d => d.toLowerCase().includes(keyword)));
-      return inFirstThreeDays && matchSearch;
-    });
+  if (isReviewMode()) {
+    flashcardDeck = buildReviewDeck(currentDay, keyword);
     flashcardIndex = 0;
     isCardFlipped = false;
     renderFlashcardView();
@@ -572,9 +779,11 @@ function applyFilter() {
 
   currentList = rawVocabData.filter(item => {
     const matchDay    = currentDay === "all" || item.day === Number(currentDay);
-    const matchSearch = item.en.toLowerCase().includes(keyword) || 
+    const matchSearch = item.en.toLowerCase().includes(keyword) ||
                         item.vi.toLowerCase().includes(keyword) ||
                         (item.title && item.title.toLowerCase().includes(keyword)) ||
+                        (item.comparative && item.comparative.toLowerCase().includes(keyword)) ||
+                        (item.superlative && item.superlative.toLowerCase().includes(keyword)) ||
                         (item.details && item.details.some(d => d.toLowerCase().includes(keyword)));
     return matchDay && matchSearch;
   });
@@ -593,7 +802,7 @@ function stopPlayAll() {
 }
 
 function playNextWord() {
-  if (currentDay === "review") {
+  if (isReviewMode()) {
     if (!isPlayingAll || flashcardIndex >= flashcardDeck.length) { stopPlayAll(); return; }
     const item = flashcardDeck[flashcardIndex];
     speakWord(item.speechText || item.en, item.id, () => {
@@ -617,8 +826,89 @@ function playNextWord() {
   });
 }
 
+function syncChrome() {
+  document.body.classList.remove("mode-home", "mode-learn", "mode-review", "mode-review-pick");
+  if (appMode === "home") {
+    document.body.classList.add("mode-home");
+  } else if (appMode === "learn") {
+    document.body.classList.add("mode-learn");
+  } else if (currentDay === "pick") {
+    document.body.classList.add("mode-review", "mode-review-pick");
+  } else {
+    document.body.classList.add("mode-review");
+  }
+}
+
+function showHome() {
+  appMode = "home";
+  if (isPlayingAll) stopPlayAll();
+  syncChrome();
+}
+
+function activateDay(day) {
+  dayPills.forEach(p => {
+    p.classList.toggle("active", p.getAttribute("data-day") === day);
+  });
+  currentDay = day;
+  searchInput.value = "";
+  clearSearchBtn.style.display = "none";
+  if (isPlayingAll) stopPlayAll();
+  if (isReviewMode()) {
+    flashcardDeck = buildReviewDeck(currentDay);
+    flashcardIndex = 0;
+    isCardFlipped = false;
+  }
+  syncChrome();
+  applyFilter();
+}
+
+function renderReviewPicker() {
+  const sets = [
+    { day: "review", title: "Review (1, 2, 3)", note: "Ôn Day 1, 2 và 3" },
+    { day: "review2", title: "Review (8, 6, 5, 4)", note: "Ôn Day 8, 6, 5 và 4" },
+    { day: "review3", title: "Review (9, 10)", note: "Ôn Day 9 và 10" },
+  ];
+  container.innerHTML = `<div class="review-picker">${sets.map(set => {
+    const count = rawVocabData.filter(w => getReviewDays(set.day).includes(w.day)).length;
+    return `
+      <button class="review-pick-card" type="button" data-review="${set.day}">
+        <span class="review-pick-icon"><i class="fa-solid fa-clone"></i></span>
+        <span>
+          <strong>${set.title}</strong>
+          <small>${count} thẻ · ${set.note}</small>
+        </span>
+      </button>`;
+  }).join("")}</div>`;
+  countBadge.textContent = "3 bộ";
+  container.querySelectorAll("[data-review]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      triggerHaptic();
+      activateDay(btn.getAttribute("data-review"));
+    });
+  });
+}
+
+function enterLearn() {
+  appMode = "learn";
+  activateDay("all");
+}
+
+function enterReview() {
+  appMode = "review";
+  currentDay = "pick";
+  dayPills.forEach(p => p.classList.remove("active"));
+  searchInput.value = "";
+  clearSearchBtn.style.display = "none";
+  if (isPlayingAll) stopPlayAll();
+  renderReviewPicker();
+  syncChrome();
+}
+
 // ===== EVENT LISTENERS =====
-searchInput.addEventListener("input", applyFilter);
+searchInput.addEventListener("input", () => {
+  if (currentDay === "pick") return;
+  applyFilter();
+});
 
 clearSearchBtn.addEventListener("click", () => {
   searchInput.value = "";
@@ -629,17 +919,21 @@ clearSearchBtn.addEventListener("click", () => {
 dayPills.forEach(pill => {
   pill.addEventListener("click", () => {
     triggerHaptic();
-    dayPills.forEach(p => p.classList.remove("active"));
-    pill.classList.add("active");
-    currentDay = pill.getAttribute("data-day");
-    if (currentDay === "review") {
-      flashcardDeck = rawVocabData.filter(w => w.day <= 3);
-      flashcardIndex = 0;
-      isCardFlipped = false;
-      if (isPlayingAll) stopPlayAll();
-    }
-    applyFilter();
+    activateDay(pill.getAttribute("data-day"));
   });
+});
+
+homeBtn.addEventListener("click", () => {
+  triggerHaptic();
+  showHome();
+});
+btnLearn.addEventListener("click", () => {
+  triggerHaptic();
+  enterLearn();
+});
+btnReview.addEventListener("click", () => {
+  triggerHaptic();
+  enterReview();
 });
 
 speedToggleBtn.addEventListener("click", () => {
@@ -659,8 +953,9 @@ speedToggleBtn.addEventListener("click", () => {
 
 playAllBtn.addEventListener("click", () => {
   triggerHaptic();
+  if (currentDay === "pick") return;
   if (isPlayingAll) { stopPlayAll(); return; }
-  if (currentDay === "review") {
+  if (isReviewMode()) {
     if (flashcardDeck.length === 0) return;
     isPlayingAll = true;
     playAllBtn.classList.add("playing-all");
@@ -678,7 +973,8 @@ playAllBtn.addEventListener("click", () => {
 
 shuffleBtn.addEventListener("click", () => {
   triggerHaptic();
-  if (currentDay === "review") {
+  if (currentDay === "pick") return;
+  if (isReviewMode()) {
     shuffleFlashcards();
     return;
   }
@@ -692,7 +988,7 @@ shuffleBtn.addEventListener("click", () => {
 
 // Phím tắt bàn phím khi ở chế độ Review
 window.addEventListener("keydown", (e) => {
-  if (currentDay !== "review") return;
+  if (!isReviewMode()) return;
   if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
 
   if (e.code === "ArrowLeft") {
@@ -721,4 +1017,4 @@ window.addEventListener("keydown", (e) => {
 if ("speechSynthesis" in window) {
   window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
 }
-renderList(rawVocabData);
+syncChrome();

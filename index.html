@@ -20,18 +20,53 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="mode-home">
+
+  <!-- ===== HOMEPAGE ===== -->
+  <section class="home-screen" id="homeScreen">
+    <div class="home-card">
+      <div class="home-brand">
+        <div class="brand-icon">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <p class="home-kicker">Tiếng Anh lớp 8</p>
+        <h1>Học từ mỗi ngày</h1>
+        <p class="home-lead">131 mục · Day 1–10 và flashcard ôn tập</p>
+      </div>
+      <div class="home-actions">
+        <button class="home-btn learn" id="btnLearn" type="button">
+          <span class="home-btn-icon"><i class="fa-solid fa-book-open"></i></span>
+          <span class="home-btn-text">
+            <strong>Học từ vựng</strong>
+            <small>Day 1 đến Day 10</small>
+          </span>
+          <i class="fa-solid fa-chevron-right home-btn-arrow"></i>
+        </button>
+        <button class="home-btn review" id="btnReview" type="button">
+          <span class="home-btn-icon"><i class="fa-solid fa-clone"></i></span>
+          <span class="home-btn-text">
+            <strong>Review</strong>
+            <small>Flashcard ôn tập</small>
+          </span>
+          <i class="fa-solid fa-chevron-right home-btn-arrow"></i>
+        </button>
+      </div>
+    </div>
+  </section>
 
   <!-- ===== STICKY TOP APP BAR ===== -->
   <header class="app-header">
     <div class="header-top">
+      <button class="home-back" id="homeBtn" type="button" aria-label="Về trang chủ">
+        <i class="fa-solid fa-house"></i>
+      </button>
       <div class="app-brand">
         <div class="brand-icon">
           <i class="fa-solid fa-graduation-cap"></i>
         </div>
         <div class="brand-title">
           <h1>Tiếng Anh Lớp 8</h1>
-          <span class="sub">74 Từ vựng · 5 buổi + Review</span>
+          <span class="sub">131 mục · Day 1–10 + Review</span>
         </div>
       </div>
       <div class="voice-badge">
@@ -51,15 +86,19 @@
 
     <!-- Day Filter Pills -->
     <div class="day-pills">
-      <button class="pill" data-day="5">📅 Day 5 </button>
-      <button class="pill" data-day="4">📅 Day 4 </button>
-      <button class="pill" data-day="1">📅 Day 1 </button>
-      <button class="pill" data-day="2">📅 Day 2 </button>
-      <button class="pill" data-day="3">📅 Day 3 </button>
-      <button class="pill" data-day="review">🃏 Review (1,2,3)</button>
-
-
-
+      <button class="pill active" data-day="all" data-mode="learn">🗂️ Tất cả</button>
+      <button class="pill" data-day="10" data-mode="learn">📅 Day 10</button>
+      <button class="pill" data-day="9" data-mode="learn">📅 Day 9</button>
+      <button class="pill" data-day="8" data-mode="learn">📅 Day 8</button>
+      <button class="pill" data-day="7" data-mode="learn">📅 Day 6</button>
+      <button class="pill" data-day="5" data-mode="learn">📅 Day 5</button>
+      <button class="pill" data-day="4" data-mode="learn">📅 Day 4</button>
+      <button class="pill" data-day="1" data-mode="learn">📅 Day 1</button>
+      <button class="pill" data-day="2" data-mode="learn">📅 Day 2</button>
+      <button class="pill" data-day="3" data-mode="learn">📅 Day 3</button>
+      <button class="pill" data-day="review" data-mode="review">🃏 Review (1,2,3)</button>
+      <button class="pill" data-day="review2" data-mode="review">🃏 Review (8,6,5,4)</button>
+      <button class="pill" data-day="review3" data-mode="review">🃏 Review (9,10)</button>
     </div>
   </header>
 
