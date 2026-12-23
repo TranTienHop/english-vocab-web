@@ -185,8 +185,8 @@ const rawVocabData = [
   { id: 140, en: "frequently",   ipa: "/ˈfriː.kwənt.li/",  vi: "Thường xuyên",           day: 11, category: "signal", catName: "Trạng từ tần suất" },
   { id: 141, en: "rarely",       ipa: "/ˈreə.li/",         vi: "Hiếm khi",               day: 11, category: "signal", catName: "Trạng từ tần suất" },
 
-  { id: 142, en: "a university", ipa: "/ə ˌjuː.nɪˈvɜː.sə.ti/", vi: "Một trường đại học (a + âm phụ âm /j/)", day: 11, category: "article", catName: "Mạo từ a / an" },
-  { id: 143, en: "an hour",      ipa: "/ən ˈaʊ.ər/",       vi: "Một giờ (an + âm nguyên âm, h câm)", day: 11, category: "article", catName: "Mạo từ a / an" },
+  { id: 142, en: "university",   ipa: "/ˌjuː.nɪˈvɜː.sə.ti/", vi: "Trường đại học",       day: 11, category: "article", catName: "Mạo từ a / an" },
+  { id: 143, en: "hour",         ipa: "/ˈaʊ.ər/",          vi: "Giờ, tiếng đồng hồ",     day: 11, category: "article", catName: "Mạo từ a / an" },
 
   { id: 144, en: "however",      ipa: "/haʊˈev.ər/",       vi: "Tuy nhiên",              day: 11, category: "conj", catName: "Trạng từ liên kết" },
   { id: 145, en: "therefore",    ipa: "/ˈðeə.fɔːr/",       vi: "Do đó, vì vậy",          day: 11, category: "conj", catName: "Trạng từ liên kết" },
