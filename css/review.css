@@ -52,7 +52,7 @@
 
 .fc-progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, #f472b6, #ec4899);
+  background: linear-gradient(90deg, #2f9e44, #c41e3a);
   border-radius: 10px;
   transition: width 0.28s ease;
 }
@@ -99,17 +99,17 @@
 
 .flashcard-front {
   background: linear-gradient(145deg, #ffffff 0%, #fff1f5 100%);
-  border-color: #f9a8d4;
+  border-color: #8fd19e;
 }
 
 .flashcard-front.is-playing {
-  border-color: #ec4899;
-  box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.2), 0 10px 25px rgba(236, 72, 153, 0.15);
+  border-color: #c41e3a;
+  box-shadow: 0 0 0 4px rgba(196, 30, 58, 0.2), 0 10px 25px rgba(196, 30, 58, 0.15);
 }
 
 .flashcard-back {
-  background: linear-gradient(145deg, #fdf2f8 0%, #ffffff 100%);
-  border-color: #f9a8d4;
+  background: linear-gradient(145deg, #f3faf4 0%, #ffffff 100%);
+  border-color: #8fd19e;
   transform: rotateY(180deg);
 }
 
@@ -129,13 +129,13 @@
 }
 
 .fc-side-badge.en {
-  background: #fce7f3;
-  color: #9d174d;
+  background: #e7f6eb;
+  color: #166534;
 }
 
 .fc-side-badge.vi {
   background: #ffe4e6;
-  color: #be123c;
+  color: #9b1b30;
 }
 
 .fc-speaker-btn {
@@ -164,7 +164,7 @@
 }
 
 .fc-grammar-title {
-  color: #e11d48;
+  color: #a4161a;
   font-size: 1.05rem;
   font-weight: 800;
   margin-bottom: 8px;
@@ -186,7 +186,7 @@
 
 .fc-word-ipa {
   font-size: 0.95rem;
-  color: #db2777;
+  color: #b42318;
   font-weight: 600;
   margin-top: 6px;
   font-family: 'Lucida Sans', 'DejaVu Sans', sans-serif;
@@ -195,7 +195,7 @@
 .fc-word-vi {
   font-size: 1.45rem;
   font-weight: 800;
-  color: #be185d;
+  color: #9b1b30;
   line-height: 1.35;
   word-break: break-word;
 }
@@ -221,7 +221,7 @@
 
 .fc-grammar-details li::before {
   content: "•";
-  color: #ec4899;
+  color: #c41e3a;
   font-weight: bold;
 }
 
@@ -264,15 +264,15 @@
 }
 
 .fc-ctrl-btn.primary {
-  background: linear-gradient(135deg, #ec4899, #f472b6);
+  background: linear-gradient(135deg, #c41e3a, #2f9e44);
   color: #ffffff;
   border: none;
-  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.35);
+  box-shadow: 0 4px 12px rgba(196, 30, 58, 0.35);
 }
 
 .fc-ctrl-btn.flip-btn {
-  background: #fff8fb;
-  border-color: #f9a8d4;
+  background: #f7fcf8;
+  border-color: #8fd19e;
 }
 
 .fc-tools-row {
@@ -300,8 +300,8 @@
 }
 
 .fc-tool-pill:hover, .fc-tool-pill:active {
-  background: #fce7f3;
-  border-color: #f9a8d4;
+  background: #e7f6eb;
+  border-color: #8fd19e;
   transform: translateY(-1px);
 }
 

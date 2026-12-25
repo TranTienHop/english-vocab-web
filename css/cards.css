@@ -84,7 +84,7 @@
   top: 0;
   bottom: 0;
   width: 4px;
-  background: var(--day-dot, #ec4899);
+  background: var(--day-dot, #c41e3a);
   opacity: 0;
   transition: opacity 0.2s;
 }
@@ -95,9 +95,9 @@
 }
 
 .vocab-card.playing {
-  border-color: #ec4899;
-  background: #fdf2f8;
-  box-shadow: 0 4px 16px rgba(236, 72, 153, 0.2);
+  border-color: #c41e3a;
+  background: #f3faf4;
+  box-shadow: 0 4px 16px rgba(196, 30, 58, 0.2);
 }
 
 .vocab-card.playing::before {
@@ -120,7 +120,7 @@
   font-size: 0.7rem;
   font-weight: 700;
   color: var(--text-muted);
-  background: #fce7f3;
+  background: #e7f6eb;
   padding: 2px 6px;
   border-radius: 5px;
 }
@@ -152,13 +152,13 @@
 .word-ipa {
   font-size: 0.85rem;
   font-weight: 600;
-  color: #db2777;
+  color: #b42318;
   font-family: 'Lucida Sans', 'DejaVu Sans', sans-serif;
 }
 
 .word-vi {
   font-size: 0.95rem;
-  color: #5b2a40;
+  color: #1f3d2a;
   font-weight: 600;
   line-height: 1.4;
 }
@@ -172,13 +172,13 @@
 
 .vocab-card.grammar-card::before {
   opacity: 1;
-  background: #e11d48;
+  background: #a4161a;
 }
 
 .grammar-title {
   font-size: 1.05rem;
   font-weight: 800;
-  color: #e11d48;
+  color: #a4161a;
   margin-bottom: 6px;
   line-height: 1.3;
 }
@@ -216,13 +216,13 @@
 }
 
 .vocab-card.grammar-card.playing {
-  border-color: #fb7185;
-  background: #fff1f2;
-  box-shadow: 0 4px 16px rgba(225, 29, 72, 0.15);
+  border-color: #e23b3b;
+  background: #fff8e8;
+  box-shadow: 0 4px 16px rgba(164, 22, 26, 0.15);
 }
 
 .vocab-card.grammar-card.playing .btn-speaker {
-  background: #e11d48;
+  background: #a4161a;
 }
 
 /* ===== SPEAKER BUTTON ===== */
@@ -246,13 +246,13 @@
 .vocab-card:active .btn-speaker { transform: scale(0.9); }
 
 .vocab-card.playing .btn-speaker {
-  background: #ec4899;
+  background: #c41e3a;
   color: #fff;
   animation: pulseWave 1s infinite alternate;
 }
 
 @keyframes pulseWave {
-  0%   { transform: scale(1);    box-shadow: 0 0 0 0   rgba(236, 72, 153, 0.45); }
-  100% { transform: scale(1.1);  box-shadow: 0 0 0 10px rgba(236, 72, 153, 0); }
+  0%   { transform: scale(1);    box-shadow: 0 0 0 0   rgba(196, 30, 58, 0.45); }
+  100% { transform: scale(1.1);  box-shadow: 0 0 0 10px rgba(196, 30, 58, 0); }
 }
 

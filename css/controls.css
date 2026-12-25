@@ -8,7 +8,7 @@
   -webkit-backdrop-filter: blur(16px);
   border-top: 1px solid var(--border);
   padding: 10px 16px calc(10px + var(--safe-bottom));
-  box-shadow: 0 -4px 16px rgba(236, 72, 153, 0.08);
+  box-shadow: 0 -4px 16px rgba(196, 30, 58, 0.08);
 }
 
 .bar-content {
@@ -24,7 +24,7 @@
   height: 48px;
   border-radius: 14px;
   border: 1px solid var(--border);
-  background: #fff8fb;
+  background: #f7fcf8;
   color: var(--text-main);
   font-size: 0.85rem;
   font-weight: 700;
@@ -40,21 +40,21 @@
 .bottom-btn:active { transform: scale(0.97); }
 
 .bottom-btn.active {
-  background: #fce7f3;
-  border-color: #f9a8d4;
+  background: #e7f6eb;
+  border-color: #8fd19e;
 }
 
 .bottom-btn.primary {
   flex: 1.5;
-  background: linear-gradient(135deg, #ec4899, #f472b6);
+  background: linear-gradient(135deg, #c41e3a, #2f9e44);
   color: #fff;
   border: none;
-  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.35);
+  box-shadow: 0 4px 12px rgba(196, 30, 58, 0.35);
 }
 
 .bottom-btn.primary.playing-all {
-  background: linear-gradient(135deg, #e11d48, #be185d);
-  box-shadow: 0 4px 12px rgba(225, 29, 72, 0.35);
+  background: linear-gradient(135deg, #a4161a, #9b1b30);
+  box-shadow: 0 4px 12px rgba(164, 22, 26, 0.35);
 }
 
 /* ===== TOAST ===== */

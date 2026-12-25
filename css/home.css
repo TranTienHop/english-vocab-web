@@ -67,15 +67,15 @@ body.mode-home .home-screen {
   padding: 16px;
   cursor: pointer;
   color: #fff;
-  box-shadow: 0 10px 24px rgba(190, 24, 93, 0.18);
+  box-shadow: 0 10px 24px rgba(155, 27, 48, 0.18);
 }
 
 .home-btn.learn {
-  background: linear-gradient(135deg, #ec4899, #fb7185);
+  background: linear-gradient(135deg, #c41e3a, #e23b3b);
 }
 
 .home-btn.review {
-  background: linear-gradient(135deg, #be185d, #e11d48);
+  background: linear-gradient(135deg, #9b1b30, #a4161a);
 }
 
 .home-btn:active {
@@ -146,7 +146,7 @@ body.mode-home .home-screen {
   width: 46px;
   height: 46px;
   border-radius: 14px;
-  background: #fce7f3;
+  background: #e7f6eb;
   color: var(--primary-dark);
   display: flex;
   align-items: center;
@@ -179,28 +179,28 @@ body.mode-home .home-screen {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #ec4899, #fb7185);
+  background: linear-gradient(135deg, #c41e3a, #e23b3b);
   color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 1.1rem;
-  box-shadow: 0 3px 8px rgba(236, 72, 153, 0.35);
+  box-shadow: 0 3px 8px rgba(196, 30, 58, 0.35);
   flex-shrink: 0;
 }
 
 .brand-title h1 {
   font-size: 1.1rem;
   font-weight: 800;
-  color: #1f0a14;
+  color: #14261a;
   line-height: 1.2;
 }
 
 .brand-title .sub {
   font-size: 0.72rem;
   font-weight: 600;
-  color: #be185d;
-  background: #fce7f3;
+  color: #9b1b30;
+  background: #e7f6eb;
   padding: 1px 7px;
   border-radius: 10px;
   display: inline-block;
@@ -212,8 +212,8 @@ body.mode-home .home-screen {
   gap: 5px;
   font-size: 0.75rem;
   font-weight: 700;
-  color: #9d174d;
-  background: #fce7f3;
+  color: #166534;
+  background: #e7f6eb;
   padding: 6px 10px;
   border-radius: 20px;
   flex-shrink: 0;

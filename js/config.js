@@ -64,16 +64,16 @@ const DAY_CONFIG = {
 
 // ===== DAY COLOR MAP =====
 const DAY_COLORS = {
-  1: { bg: "#fdf2f8", border: "#f9a8d4", text: "#be185d", dot: "#f472b6" },
-  2: { bg: "#fce7f3", border: "#f472b6", text: "#9d174d", dot: "#ec4899" },
-  3: { bg: "#fbcfe8", border: "#ec4899", text: "#831843", dot: "#db2777" },
-  4: { bg: "#fff1f2", border: "#fda4af", text: "#be123c", dot: "#f43f5e" },
-  5: { bg: "#fdf2f8", border: "#f9a8d4", text: "#9d174d", dot: "#be185d" },
-  7: { bg: "#fdf2f8", border: "#f9a8d4", text: "#be185d", dot: "#ec4899" },
+  1: { bg: "#f3faf4", border: "#8fd19e", text: "#9b1b30", dot: "#2f9e44" },
+  2: { bg: "#e7f6eb", border: "#2f9e44", text: "#166534", dot: "#c41e3a" },
+  3: { bg: "#cfe8d4", border: "#c41e3a", text: "#14532d", dot: "#b42318" },
+  4: { bg: "#fff8e8", border: "#f0c36a", text: "#9b1b30", dot: "#c41e3a" },
+  5: { bg: "#f3faf4", border: "#8fd19e", text: "#166534", dot: "#9b1b30" },
+  7: { bg: "#f3faf4", border: "#8fd19e", text: "#9b1b30", dot: "#c41e3a" },
   8: { bg: "#fef2f2", border: "#fca5a5", text: "#b91c1c", dot: "#ef4444" },
-  9: { bg: "#fdf2f8", border: "#f9a8d4", text: "#9d174d", dot: "#db2777" },
-  10: { bg: "#fff1f2", border: "#fda4af", text: "#be123c", dot: "#f43f5e" },
-  11: { bg: "#fce7f3", border: "#f472b6", text: "#9d174d", dot: "#ec4899" },
-  12: { bg: "#fff1f2", border: "#fda4af", text: "#be123c", dot: "#f43f5e" },
-  13: { bg: "#fdf2f8", border: "#f9a8d4", text: "#be185d", dot: "#ec4899" },
+  9: { bg: "#f3faf4", border: "#8fd19e", text: "#166534", dot: "#b42318" },
+  10: { bg: "#fff8e8", border: "#f0c36a", text: "#9b1b30", dot: "#c41e3a" },
+  11: { bg: "#e7f6eb", border: "#2f9e44", text: "#166534", dot: "#c41e3a" },
+  12: { bg: "#fff8e8", border: "#f0c36a", text: "#9b1b30", dot: "#c41e3a" },
+  13: { bg: "#f3faf4", border: "#8fd19e", text: "#9b1b30", dot: "#c41e3a" },
 };

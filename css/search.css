@@ -21,7 +21,7 @@
   padding: 0 40px 0 40px;
   border-radius: 12px;
   border: 1.5px solid var(--border);
-  background: #fff8fb;
+  background: #f7fcf8;
   outline: none;
   transition: all 0.2s ease;
   color: var(--text-main);
@@ -30,7 +30,7 @@
 .search-wrapper input:focus {
   background: #fff;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.15);
+  box-shadow: 0 0 0 3px rgba(196, 30, 58, 0.15);
 }
 
 .clear-search {
@@ -61,7 +61,7 @@
 .pill {
   flex-shrink: 0;
   border: 1.5px solid var(--border);
-  background: #fce7f3;
+  background: #e7f6eb;
   color: var(--text-sub);
   font-size: 0.82rem;
   font-weight: 700;
@@ -75,55 +75,55 @@
   background: var(--primary);
   color: #fff;
   border-color: var(--primary);
-  box-shadow: 0 2px 8px rgba(236, 72, 153, 0.3);
+  box-shadow: 0 2px 8px rgba(196, 30, 58, 0.3);
 }
 
 .pill[data-day="1"].active {
-  background: #f472b6;
-  border-color: #f472b6;
+  background: #2f9e44;
+  border-color: #2f9e44;
 }
 
 .pill[data-day="2"].active {
-  background: #ec4899;
-  border-color: #ec4899;
+  background: #c41e3a;
+  border-color: #c41e3a;
 }
 
 .pill[data-day="3"].active {
-  background: #db2777;
-  border-color: #db2777;
+  background: #b42318;
+  border-color: #b42318;
 }
 
 .pill[data-day="review"].active,
 .pill[data-day="review2"].active,
 .pill[data-day="review3"].active {
-  background: linear-gradient(135deg, #fb7185, #e11d48);
-  border-color: #e11d48;
+  background: linear-gradient(135deg, #e23b3b, #a4161a);
+  border-color: #a4161a;
   color: #fff;
-  box-shadow: 0 3px 10px rgba(225, 29, 72, 0.3);
+  box-shadow: 0 3px 10px rgba(164, 22, 26, 0.3);
 }
 
 .pill[data-day="4"].active {
-  background: #f43f5e;
-  border-color: #f43f5e;
+  background: #c41e3a;
+  border-color: #c41e3a;
 }
 
 .pill[data-day="5"].active {
-  background: #be185d;
-  border-color: #be185d;
+  background: #9b1b30;
+  border-color: #9b1b30;
 }
 
 .pill[data-day="7"].active {
-  background: #ec4899;
-  border-color: #ec4899;
+  background: #c41e3a;
+  border-color: #c41e3a;
 }
 
 .pill[data-day="9"].active {
-  background: #db2777;
-  border-color: #db2777;
+  background: #b42318;
+  border-color: #b42318;
 }
 
 .pill[data-day="10"].active {
-  background: #f43f5e;
-  border-color: #f43f5e;
+  background: #c41e3a;
+  border-color: #c41e3a;
 }
 
