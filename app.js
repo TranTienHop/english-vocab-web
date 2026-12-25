@@ -191,6 +191,40 @@ const rawVocabData = [
   { id: 144, en: "however",      ipa: "/haʊˈev.ər/",       vi: "Tuy nhiên",              day: 11, category: "conj", catName: "Trạng từ liên kết" },
   { id: 145, en: "therefore",    ipa: "/ˈðeə.fɔːr/",       vi: "Do đó, vì vậy",          day: 11, category: "conj", catName: "Trạng từ liên kết" },
   { id: 146, en: "otherwise",    ipa: "/ˈʌð.ə.waɪz/",      vi: "Nếu không thì",          day: 11, category: "conj", catName: "Trạng từ liên kết" },
+
+  // ── DAY 12 ── Từ vựng A1
+  { id: 147, en: "Prefer",  vi: "Thích hơn",  day: 12, layout: "branch2", speechText: "Prefer",  category: "verb-both", catName: "V-ing / to V" },
+  { id: 148, en: "website",   ipa: "/ˈweb.saɪt/",      vi: "Trang web",           day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 149, en: "message",   ipa: "/ˈmes.ɪdʒ/",       vi: "Tin nhắn",            day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 150, en: "garden",    ipa: "/ˈɡɑː.dən/",       vi: "Khu vườn",            day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 151, en: "farm",      ipa: "/fɑːm/",           vi: "Nông trại",           day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 152, en: "farmer",    ipa: "/ˈfɑː.mər/",       vi: "Nông dân",            day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 153, en: "field",     ipa: "/fiːld/",          vi: "Cánh đồng",           day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 154, en: "rice",      ipa: "/raɪs/",           vi: "Lúa, gạo",            day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 155, en: "family",    ipa: "/ˈfæm.əl.i/",      vi: "Gia đình",            day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 156, en: "friend",    ipa: "/frend/",          vi: "Bạn",                 day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 157, en: "club",      ipa: "/klʌb/",           vi: "Câu lạc bộ",          day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 158, en: "sport",     ipa: "/spɔːt/",          vi: "Thể thao",            day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 159, en: "healthy",   ipa: "/ˈhel.θi/",        vi: "Khỏe mạnh",           day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 160, en: "holiday",   ipa: "/ˈhɒl.ə.deɪ/",     vi: "Kỳ nghỉ",             day: 12, category: "vocab", catName: "Từ vựng A1" },
+  { id: 161, en: "weekend",   ipa: "/ˌwiːkˈend/",      vi: "Cuối tuần",           day: 12, category: "vocab", catName: "Từ vựng A1" },
+
+  // ── DAY 13 ── Từ vựng A1
+  { id: 162, en: "cinema",      ipa: "/ˈsɪn.ə.mə/",      vi: "Rạp chiếu phim",     day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 163, en: "park",        ipa: "/pɑːk/",           vi: "Công viên",          day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 164, en: "house",       ipa: "/haʊs/",           vi: "Ngôi nhà",           day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 165, en: "mountain",    ipa: "/ˈmaʊn.tɪn/",      vi: "Ngọn núi",           day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 166, en: "culture",     ipa: "/ˈkʌl.tʃər/",      vi: "Văn hóa",            day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 167, en: "dance",       ipa: "/dɑːns/",          vi: "Múa, nhảy",          day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 168, en: "song",        ipa: "/sɒŋ/",            vi: "Bài hát",            day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 169, en: "food",        ipa: "/fuːd/",           vi: "Thức ăn",            day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 170, en: "flower",      ipa: "/ˈflaʊ.ər/",       vi: "Hoa",                day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 171, en: "tree",        ipa: "/triː/",           vi: "Cây",                day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 172, en: "group",       ipa: "/ɡruːp/",          vi: "Nhóm",               day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 173, en: "music",       ipa: "/ˈmjuː.zɪk/",      vi: "Âm nhạc",            day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 174, en: "community",   ipa: "/kəˈmjuː.nə.ti/",  vi: "Cộng đồng",          day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 175, en: "countryside", ipa: "/ˈkʌn.tri.saɪd/",  vi: "Nông thôn",          day: 13, category: "vocab", catName: "Từ vựng A1" },
+  { id: 176, en: "cycle",       ipa: "/ˈsaɪ.kəl/",       vi: "Đạp xe (bike)",      day: 13, category: "vocab", catName: "Từ vựng A1" },
 ];
 
 // Review sets (UI Day 6 = data day 7)
@@ -250,6 +284,8 @@ const DAY_CONFIG = {
   9:       { label: "📅 Day 9", count: rawVocabData.filter(w => w.day === 9).length },
   10:      { label: "📅 Day 10", count: rawVocabData.filter(w => w.day === 10).length },
   11:      { label: "📅 Day 11", count: rawVocabData.filter(w => w.day === 11).length },
+  12:      { label: "📅 Day 12", count: rawVocabData.filter(w => w.day === 12).length },
+  13:      { label: "📅 Day 13", count: rawVocabData.filter(w => w.day === 13).length },
   review:  { label: "🃏 Review (1,2,3)",   count: rawVocabData.filter(w => [1, 2, 3].includes(w.day)).length },
   review2: { label: "🃏 Review (8,6,5,4)", count: rawVocabData.filter(w => [4, 5, 7, 8].includes(w.day)).length },
   review3: { label: "🃏 Review (9,10)",    count: rawVocabData.filter(w => [9, 10].includes(w.day)).length },
@@ -300,6 +336,8 @@ const DAY_COLORS = {
   9: { bg: "#fdf2f8", border: "#f9a8d4", text: "#9d174d", dot: "#db2777" },
   10: { bg: "#fff1f2", border: "#fda4af", text: "#be123c", dot: "#f43f5e" },
   11: { bg: "#fce7f3", border: "#f472b6", text: "#9d174d", dot: "#ec4899" },
+  12: { bg: "#fff1f2", border: "#fda4af", text: "#be123c", dot: "#f43f5e" },
+  13: { bg: "#fdf2f8", border: "#f9a8d4", text: "#be185d", dot: "#ec4899" },
 };
 
 // ===== RENDER CARDS =====
