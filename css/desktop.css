@@ -1,0 +1,14 @@
+/* ===== DESKTOP ===== */
+@media (min-width: 768px) {
+  body { padding-top: 1rem; }
+  .app-header {
+    max-width: 680px;
+    margin: 0 auto;
+    border-radius: 20px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+  }
+  .main-content { max-width: 680px; }
+  .bar-content  { max-width: 680px; }
+}
+

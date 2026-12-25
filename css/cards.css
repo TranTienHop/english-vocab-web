@@ -1,0 +1,258 @@
+/* ===== MAIN CONTENT ===== */
+.main-content {
+  padding: 14px 14px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.stats-hint {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  padding: 0 2px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.count-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+/* ===== DAY SECTION HEADER ===== */
+.day-section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: 1.5px solid;
+  font-size: 0.85rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  margin-top: 4px;
+  letter-spacing: 0.3px;
+}
+
+.day-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.day-word-count {
+  margin-left: auto;
+  font-size: 0.72rem;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+/* ===== VOCAB LIST ===== */
+.vocab-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vocab-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  border: 1.5px solid var(--border);
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.15s ease, border-color 0.15s, background-color 0.15s, box-shadow 0.15s;
+  position: relative;
+  overflow: hidden;
+}
+
+.vocab-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--day-dot, #ec4899);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.vocab-card:active {
+  transform: scale(0.98);
+  background-color: #fff1f5;
+}
+
+.vocab-card.playing {
+  border-color: #ec4899;
+  background: #fdf2f8;
+  box-shadow: 0 4px 16px rgba(236, 72, 153, 0.2);
+}
+
+.vocab-card.playing::before {
+  opacity: 1;
+}
+
+.card-left {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.card-num {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  background: #fce7f3;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+.card-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.word-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 3px;
+}
+
+.word-en {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.2px;
+  line-height: 1.25;
+}
+
+.word-ipa {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #db2777;
+  font-family: 'Lucida Sans', 'DejaVu Sans', sans-serif;
+}
+
+.word-vi {
+  font-size: 0.95rem;
+  color: #5b2a40;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ===== GRAMMAR CARD ===== */
+.vocab-card.grammar-card {
+  align-items: flex-start;
+  background: #fff7f7;
+  border-color: #fecaca;
+}
+
+.vocab-card.grammar-card::before {
+  opacity: 1;
+  background: #e11d48;
+}
+
+.grammar-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #e11d48;
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.word-en.grammar-en {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.45;
+}
+
+.grammar-details {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.grammar-details li {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #64748b;
+  line-height: 1.4;
+  padding-left: 12px;
+  position: relative;
+}
+
+.grammar-details li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #94a3b8;
+}
+
+.vocab-card.grammar-card.playing {
+  border-color: #fb7185;
+  background: #fff1f2;
+  box-shadow: 0 4px 16px rgba(225, 29, 72, 0.15);
+}
+
+.vocab-card.grammar-card.playing .btn-speaker {
+  background: #e11d48;
+}
+
+/* ===== SPEAKER BUTTON ===== */
+.card-action { flex-shrink: 0; }
+
+.btn-speaker {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  background: var(--primary-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16,1,0.3,1);
+}
+
+.vocab-card:active .btn-speaker { transform: scale(0.9); }
+
+.vocab-card.playing .btn-speaker {
+  background: #ec4899;
+  color: #fff;
+  animation: pulseWave 1s infinite alternate;
+}
+
+@keyframes pulseWave {
+  0%   { transform: scale(1);    box-shadow: 0 0 0 0   rgba(236, 72, 153, 0.45); }
+  100% { transform: scale(1.1);  box-shadow: 0 0 0 10px rgba(236, 72, 153, 0); }
+}
+

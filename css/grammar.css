@@ -1,0 +1,150 @@
+/* ===== DAY 7 GRAMMAR LAYOUTS (cùng tông hồng như các day khác) ===== */
+.vocab-card.layout-branch2,
+.vocab-card.layout-branch1,
+.vocab-card.layout-chain,
+.vocab-card.layout-signal {
+  align-items: center;
+}
+
+.teal-body {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(64px, 0.9fr) minmax(88px, 1.1fr) minmax(72px, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+
+.teal-verb {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+.teal-vi {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #5b2a40;
+  text-align: right;
+  line-height: 1.3;
+}
+
+.branch-fork {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+}
+
+.branch-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #be185d;
+}
+
+.branch-line.up .branch-arrow,
+.branch-line.down .branch-arrow {
+  color: #ec4899;
+}
+
+.branch-arrow {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.branch-label {
+  font-family: 'Lucida Sans', 'DejaVu Sans', monospace;
+  letter-spacing: 0.2px;
+}
+
+.branch-single {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #be185d;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.chain-body {
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.chain-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  min-width: 0;
+}
+
+.chain-word {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #334155;
+  line-height: 1.25;
+}
+
+.chain-word.root {
+  color: #0f172a;
+  font-size: 1.05rem;
+}
+
+.chain-arrow {
+  color: #ec4899;
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.chain-vi {
+  white-space: nowrap;
+}
+
+.signal-row {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.signal-en {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.signal-sep {
+  color: #ec4899;
+  font-weight: 700;
+}
+
+.signal-vi {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #5b2a40;
+}
+
+@media (max-width: 420px) {
+  .teal-body {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .teal-vi,
+  .chain-vi {
+    text-align: left;
+  }
+
+  .chain-body {
+    grid-template-columns: 1fr;
+  }
+}
+

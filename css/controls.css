@@ -1,0 +1,99 @@
+/* ===== BOTTOM NAV BAR ===== */
+.mobile-bottom-bar {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 50;
+  background: rgba(255, 245, 248, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border);
+  padding: 10px 16px calc(10px + var(--safe-bottom));
+  box-shadow: 0 -4px 16px rgba(236, 72, 153, 0.08);
+}
+
+.bar-content {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bottom-btn {
+  flex: 1;
+  height: 48px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: #fff8fb;
+  color: var(--text-main);
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.bottom-btn:active { transform: scale(0.97); }
+
+.bottom-btn.active {
+  background: #fce7f3;
+  border-color: #f9a8d4;
+}
+
+.bottom-btn.primary {
+  flex: 1.5;
+  background: linear-gradient(135deg, #ec4899, #f472b6);
+  color: #fff;
+  border: none;
+  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.35);
+}
+
+.bottom-btn.primary.playing-all {
+  background: linear-gradient(135deg, #e11d48, #be185d);
+  box-shadow: 0 4px 12px rgba(225, 29, 72, 0.35);
+}
+
+/* ===== TOAST ===== */
+.toast-pill {
+  position: fixed;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-16px);
+  background: #0f172a;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+  z-index: 100;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.25s cubic-bezier(0.18,0.89,0.32,1.28);
+}
+
+.toast-pill.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+/* ===== EMPTY STATE ===== */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-muted);
+}
+.empty-state i {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+  color: #cbd5e1;
+  display: block;
+}
+
